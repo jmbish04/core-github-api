@@ -8,7 +8,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc-original.txt",
-    "discovered_at": "2026-12-19T00:02:28.414605+00:00"
+    "discovered_at": "2026-12-20T00:02:43.806614+00:00"
   },
   {
     "name": "dbmartin00/fme-alert-cloudflare",
@@ -18,7 +18,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.orig",
-    "discovered_at": "2026-12-19T00:02:29.622325+00:00"
+    "discovered_at": "2026-12-20T00:02:44.993670+00:00"
   },
   {
     "name": "dengyie/one-mail",
@@ -28,7 +28,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:30.804513+00:00"
+    "discovered_at": "2026-12-20T00:02:46.163145+00:00"
   },
   {
     "name": "yyong008/react-router-antd-admin",
@@ -38,7 +38,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:32.043433+00:00"
+    "discovered_at": "2026-12-20T00:02:47.323465+00:00"
   },
   {
     "name": "xsser/cliproxyapi-cloudflare-stack",
@@ -48,7 +48,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:33.166608+00:00"
+    "discovered_at": "2026-12-20T00:02:48.458086+00:00"
   },
   {
     "name": "xero00000/expert-streaming-engine",
@@ -58,7 +58,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:34.299106+00:00"
+    "discovered_at": "2026-12-20T00:02:49.611951+00:00"
   },
   {
     "name": "0xDarkMatter/claude-mods",
@@ -68,7 +68,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:02:35.422565+00:00"
+    "discovered_at": "2026-12-20T00:02:50.730367+00:00"
   },
   {
     "name": "traffictorch/traffic-torch",
@@ -78,7 +78,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.old",
-    "discovered_at": "2026-12-19T00:02:36.626744+00:00"
+    "discovered_at": "2026-12-20T00:02:51.914249+00:00"
   },
   {
     "name": "simple10/openclaw-stack",
@@ -88,7 +88,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:37.790103+00:00"
+    "discovered_at": "2026-12-20T00:02:53.080331+00:00"
   },
   {
     "name": "soficis/gemini-cli-proxy",
@@ -98,7 +98,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:38.982732+00:00"
+    "discovered_at": "2026-12-20T00:02:54.280362+00:00"
   },
   {
     "name": "StampyAI/stampy-ui",
@@ -108,19 +108,19 @@
       "Remix"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:40.162714+00:00"
+    "discovered_at": "2026-12-20T00:02:55.461710+00:00"
   },
   {
     "name": "yashau/yPad",
     "url": "https://github.com/yashau/yPad",
     "description": "A secure, real-time collaborative paste application with ephemeral notes, built on Cloudflare Workers",
     "detected_stack": [
-      "Shadcn",
       "Hono",
+      "Shadcn",
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:02:41.381851+00:00"
+    "discovered_at": "2026-12-20T00:02:56.608239+00:00"
   },
   {
     "name": "hkilictr/ProjeMetri.Private",
@@ -130,7 +130,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.ornek",
-    "discovered_at": "2026-12-19T00:02:42.545527+00:00"
+    "discovered_at": "2026-12-20T00:02:57.770802+00:00"
   },
   {
     "name": "thoropass-public/area51",
@@ -140,7 +140,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:43.735605+00:00"
+    "discovered_at": "2026-12-20T00:02:58.956534+00:00"
   },
   {
     "name": "theodo-group/afk",
@@ -150,7 +150,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:44.892146+00:00"
+    "discovered_at": "2026-12-20T00:03:00.152104+00:00"
   },
   {
     "name": "hoochanlon/CF-Proxy-B2",
@@ -160,7 +160,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:46.057176+00:00"
+    "discovered_at": "2026-12-20T00:03:01.345928+00:00"
   },
   {
     "name": "huangrx6/cf-temp-email",
@@ -170,7 +170,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:47.178799+00:00"
+    "discovered_at": "2026-12-20T00:03:02.518733+00:00"
   },
   {
     "name": "ckorhonen/claude-skills",
@@ -180,7 +180,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:48.310821+00:00"
+    "discovered_at": "2026-12-20T00:03:03.622907+00:00"
   },
   {
     "name": "yashau/rihaPDF",
@@ -190,7 +190,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:02:49.503719+00:00"
+    "discovered_at": "2026-12-20T00:03:04.840285+00:00"
   },
   {
     "name": "AI-Makerspace/AI-Makerspace",
@@ -200,22 +200,22 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:50.661436+00:00"
+    "discovered_at": "2026-12-20T00:03:05.995219+00:00"
   },
   {
     "name": "Shakenokirimi12/chousei-kun-oss",
     "url": "https://github.com/Shakenokirimi12/chousei-kun-oss",
     "description": "No description",
     "detected_stack": [
-      "Hono",
       "Drizzle",
       "Next.js",
-      "OpenAI",
+      "Radix",
+      "Hono",
       "Tailwind",
-      "Radix"
+      "OpenAI"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:51.868633+00:00"
+    "discovered_at": "2026-12-20T00:03:07.212209+00:00"
   },
   {
     "name": "EdgeKits/repoaccess-core",
@@ -225,19 +225,19 @@
       "Hono"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:53.064555+00:00"
+    "discovered_at": "2026-12-20T00:03:08.392521+00:00"
   },
   {
     "name": "OysterD3/tesboard",
     "url": "https://github.com/OysterD3/tesboard",
     "description": "Read-only personal dashboard for your Tesla on the official Fleet API \u2014 charging history, per-charge cost + drivable range, and drive records. TanStack Start on Cloudflare Workers.",
     "detected_stack": [
+      "Drizzle",
       "Radix",
-      "Tailwind",
-      "Drizzle"
+      "Tailwind"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:54.224895+00:00"
+    "discovered_at": "2026-12-20T00:03:09.569007+00:00"
   },
   {
     "name": "DreamsHive/cloakmail",
@@ -247,7 +247,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:55.402781+00:00"
+    "discovered_at": "2026-12-20T00:03:10.770054+00:00"
   },
   {
     "name": "CyberNova2333/cloudforge",
@@ -258,7 +258,7 @@
       "Drizzle"
     ],
     "config_file": "wrangler.jsonc.ci",
-    "discovered_at": "2026-12-19T00:02:56.591593+00:00"
+    "discovered_at": "2026-12-20T00:03:11.929361+00:00"
   },
   {
     "name": "iZiTTMarvin/Enhanced-cloud-based-temporary-email",
@@ -268,7 +268,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:02:57.715395+00:00"
+    "discovered_at": "2026-12-20T00:03:13.054609+00:00"
   },
   {
     "name": "accessdlsu/leapify",
@@ -278,7 +278,7 @@
       "Hono"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:02:58.882176+00:00"
+    "discovered_at": "2026-12-20T00:03:14.215330+00:00"
   },
   {
     "name": "unclebob/family-and-friends-store",
@@ -288,7 +288,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:00.041391+00:00"
+    "discovered_at": "2026-12-20T00:03:15.394523+00:00"
   },
   {
     "name": "Hussain-Hakimi/Portfolio_website",
@@ -298,7 +298,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:03:01.201130+00:00"
+    "discovered_at": "2026-12-20T00:03:16.585700+00:00"
   },
   {
     "name": "oraoraoraaa/grok-factory-sub2api",
@@ -308,7 +308,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:02.354497+00:00"
+    "discovered_at": "2026-12-20T00:03:17.752807+00:00"
   },
   {
     "name": "falcoschaefer99-eng/muse-brain",
@@ -318,7 +318,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:03.501323+00:00"
+    "discovered_at": "2026-12-20T00:03:18.938450+00:00"
   },
   {
     "name": "ashlrai/webfetch",
@@ -328,22 +328,22 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.bak",
-    "discovered_at": "2026-12-19T00:03:04.679535+00:00"
+    "discovered_at": "2026-12-20T00:03:20.145456+00:00"
   },
   {
     "name": "corymhayes/job-journal",
     "url": "https://github.com/corymhayes/job-journal",
     "description": "A modern, full-stack job application management system that helps you organize, track, and monitor your job applications through every stage of the hiring pipeline.",
     "detected_stack": [
-      "Hono",
       "Drizzle",
       "Next.js",
+      "Radix",
+      "Hono",
       "Shadcn",
-      "Tailwind",
-      "Radix"
+      "Tailwind"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:05.863191+00:00"
+    "discovered_at": "2026-12-20T00:03:21.325956+00:00"
   },
   {
     "name": "ohkami-rs/ohkami",
@@ -353,7 +353,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:03:06.988631+00:00"
+    "discovered_at": "2026-12-20T00:03:22.516212+00:00"
   },
   {
     "name": "madisontran16/serverless-dns-codedays2026",
@@ -363,7 +363,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.save",
-    "discovered_at": "2026-12-19T00:03:08.192288+00:00"
+    "discovered_at": "2026-12-20T00:03:23.678998+00:00"
   },
   {
     "name": "AdamArcane/recipebox-share-worker",
@@ -373,7 +373,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:03:09.386750+00:00"
+    "discovered_at": "2026-12-20T00:03:24.848894+00:00"
   },
   {
     "name": "mrksye/futatoki-app",
@@ -383,7 +383,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:03:10.586278+00:00"
+    "discovered_at": "2026-12-20T00:03:26.044317+00:00"
   },
   {
     "name": "portel-dev/photon",
@@ -393,7 +393,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:11.797401+00:00"
+    "discovered_at": "2026-12-20T00:03:27.220499+00:00"
   },
   {
     "name": "tbdsux/jobtrackify",
@@ -404,7 +404,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:13.010807+00:00"
+    "discovered_at": "2026-12-20T00:03:28.432811+00:00"
   },
   {
     "name": "tianrking/wechat-gateway",
@@ -414,7 +414,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:14.231186+00:00"
+    "discovered_at": "2026-12-20T00:03:29.652865+00:00"
   },
   {
     "name": "doganau/token-panosu",
@@ -424,7 +424,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.ornek",
-    "discovered_at": "2026-12-19T00:03:15.413461+00:00"
+    "discovered_at": "2026-12-20T00:03:30.811568+00:00"
   },
   {
     "name": "inevity/thebalance",
@@ -434,20 +434,20 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.tpl",
-    "discovered_at": "2026-12-19T00:03:16.541784+00:00"
+    "discovered_at": "2026-12-20T00:03:31.930674+00:00"
   },
   {
     "name": "Amery2010/midjourney-prompt-generator",
     "url": "https://github.com/Amery2010/midjourney-prompt-generator",
     "description": "Midjourney prompt generator",
     "detected_stack": [
-      "Next.js",
       "OpenAI",
       "Radix",
+      "Next.js",
       "Tailwind"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:03:17.752471+00:00"
+    "discovered_at": "2026-12-20T00:03:33.159607+00:00"
   },
   {
     "name": "konamgil/mandu",
@@ -457,7 +457,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:18.918714+00:00"
+    "discovered_at": "2026-12-20T00:03:34.317018+00:00"
   },
   {
     "name": "borgius/freepieces",
@@ -467,7 +467,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.tmpl",
-    "discovered_at": "2026-12-19T00:03:20.065430+00:00"
+    "discovered_at": "2026-12-20T00:03:35.538336+00:00"
   },
   {
     "name": "pigri/cf-n8n-proxy",
@@ -477,20 +477,20 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml_example",
-    "discovered_at": "2026-12-19T00:03:21.199560+00:00"
+    "discovered_at": "2026-12-20T00:03:36.707351+00:00"
   },
   {
     "name": "foxlau/react-router-v7-remix-auth",
     "url": "https://github.com/foxlau/react-router-v7-remix-auth",
     "description": "\ud83d\udcbf Starter Kit for React Router v7 and Remix Auth on Cloudflare Workers.",
     "detected_stack": [
-      "Remix",
       "Radix",
-      "Tailwind",
-      "Drizzle"
+      "Drizzle",
+      "Remix",
+      "Tailwind"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:22.374519+00:00"
+    "discovered_at": "2026-12-20T00:03:37.884619+00:00"
   },
   {
     "name": "alemiherbert/gadgets",
@@ -500,7 +500,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml.backup",
-    "discovered_at": "2026-12-19T00:03:23.590929+00:00"
+    "discovered_at": "2026-12-20T00:03:39.132776+00:00"
   },
   {
     "name": "TrueWatchTech/datakit-cloudflare-worker",
@@ -510,7 +510,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:03:24.790537+00:00"
+    "discovered_at": "2026-12-20T00:03:40.354014+00:00"
   },
   {
     "name": "Aziz-PirieBrown/cloudmail",
@@ -520,7 +520,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:26.008568+00:00"
+    "discovered_at": "2026-12-20T00:03:41.514102+00:00"
   },
   {
     "name": "nusu-github/cf-workers-s3-proxy",
@@ -530,7 +530,7 @@
       "Hono"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:03:27.154678+00:00"
+    "discovered_at": "2026-12-20T00:03:42.680677+00:00"
   },
   {
     "name": "ignaciohermosillacornejo/otp-please",
@@ -540,7 +540,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:03:28.352438+00:00"
+    "discovered_at": "2026-12-20T00:03:43.910353+00:00"
   },
   {
     "name": "engine9-ai/core",
@@ -550,7 +550,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:29.503683+00:00"
+    "discovered_at": "2026-12-20T00:03:45.080283+00:00"
   },
   {
     "name": "windsorcli/talos-incus",
@@ -560,19 +560,19 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:30.655294+00:00"
+    "discovered_at": "2026-12-20T00:03:46.217160+00:00"
   },
   {
     "name": "itsgotpower/pare",
     "url": "https://github.com/itsgotpower/pare",
     "description": "Local-first personal finance app with MCP. Parses bank/CC PDF statements, categorizes, tracks spending & goals.",
     "detected_stack": [
-      "Next.js",
       "Shadcn",
+      "Next.js",
       "Tailwind"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:03:31.836917+00:00"
+    "discovered_at": "2026-12-20T00:03:47.386370+00:00"
   },
   {
     "name": "mohangk/mobile-newsblur",
@@ -582,7 +582,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:03:33.069018+00:00"
+    "discovered_at": "2026-12-20T00:03:48.603280+00:00"
   },
   {
     "name": "graz-sh/graz",
@@ -592,7 +592,7 @@
       "Next.js"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:03:34.248429+00:00"
+    "discovered_at": "2026-12-20T00:03:49.772181+00:00"
   },
   {
     "name": "lorenzo-milicia/go-vanity-router",
@@ -602,7 +602,7 @@
       "Hono"
     ],
     "config_file": "wrangler.toml.dist",
-    "discovered_at": "2026-12-19T00:03:35.452881+00:00"
+    "discovered_at": "2026-12-20T00:03:50.948015+00:00"
   },
   {
     "name": "wqlC/cloud-gram-store",
@@ -612,7 +612,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:36.677271+00:00"
+    "discovered_at": "2026-12-20T00:03:52.139474+00:00"
   },
   {
     "name": "domkirby/cf-shortlinks",
@@ -622,7 +622,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:37.891352+00:00"
+    "discovered_at": "2026-12-20T00:03:53.272259+00:00"
   },
   {
     "name": "okayu9/myamori",
@@ -633,7 +633,7 @@
       "Drizzle"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:39.066474+00:00"
+    "discovered_at": "2026-12-20T00:03:54.444280+00:00"
   },
   {
     "name": "Adarsh-Dhar/bot-paywall",
@@ -643,7 +643,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.bak",
-    "discovered_at": "2026-12-19T00:03:40.236844+00:00"
+    "discovered_at": "2026-12-20T00:03:55.670144+00:00"
   },
   {
     "name": "cloud-solutions/upsun-status-slack",
@@ -653,7 +653,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:41.410695+00:00"
+    "discovered_at": "2026-12-20T00:03:56.840069+00:00"
   },
   {
     "name": "VastOceanLabs/pdfree-tools",
@@ -663,7 +663,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml.txt",
-    "discovered_at": "2026-12-19T00:03:42.605517+00:00"
+    "discovered_at": "2026-12-20T00:03:58.033016+00:00"
   },
   {
     "name": "Logos-Flux/cloudflare-multiagent",
@@ -673,7 +673,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.bak",
-    "discovered_at": "2026-12-19T00:03:43.764118+00:00"
+    "discovered_at": "2026-12-20T00:03:59.179233+00:00"
   },
   {
     "name": "bamr87/zer0-mistakes",
@@ -683,7 +683,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:45.124146+00:00"
+    "discovered_at": "2026-12-20T00:04:00.300357+00:00"
   },
   {
     "name": "ooyyh/git-workers",
@@ -693,7 +693,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:46.311143+00:00"
+    "discovered_at": "2026-12-20T00:04:01.518860+00:00"
   },
   {
     "name": "WileyLabs/web-redirects-cli",
@@ -703,7 +703,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:03:47.479775+00:00"
+    "discovered_at": "2026-12-20T00:04:02.745510+00:00"
   },
   {
     "name": "nicholasgriffintn/ai-platform",
@@ -713,7 +713,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:48.620526+00:00"
+    "discovered_at": "2026-12-20T00:04:03.890621+00:00"
   },
   {
     "name": "relay-development/relay-design-system",
@@ -723,7 +723,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:03:49.779645+00:00"
+    "discovered_at": "2026-12-20T00:04:05.102813+00:00"
   },
   {
     "name": "luscoma/mcp-cf-access-shim",
@@ -733,7 +733,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.template",
-    "discovered_at": "2026-12-19T00:03:50.935484+00:00"
+    "discovered_at": "2026-12-20T00:04:06.272295+00:00"
   },
   {
     "name": "domkirby/SecretShare-CF",
@@ -743,7 +743,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:52.104972+00:00"
+    "discovered_at": "2026-12-20T00:04:07.438174+00:00"
   },
   {
     "name": "marcus-campos/miblo-relay",
@@ -754,7 +754,17 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:03:53.278825+00:00"
+    "discovered_at": "2026-12-20T00:04:08.650721+00:00"
+  },
+  {
+    "name": "Narayaaana11/order-it-up",
+    "url": "https://github.com/Narayaaana11/order-it-up",
+    "description": "No description",
+    "detected_stack": [
+      "Standard Worker"
+    ],
+    "config_file": "wrangler.toml.backup",
+    "discovered_at": "2026-12-20T00:04:09.903349+00:00"
   },
   {
     "name": "just-every/skill",
@@ -764,7 +774,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:54.469091+00:00"
+    "discovered_at": "2026-12-20T00:04:11.100995+00:00"
   },
   {
     "name": "developer-mp/slideboost",
@@ -774,7 +784,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:55.619791+00:00"
+    "discovered_at": "2026-12-20T00:04:12.264025+00:00"
   },
   {
     "name": "dbuskariol/triage",
@@ -784,27 +794,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:56.758113+00:00"
-  },
-  {
-    "name": "Jonnyan404/clip9",
-    "url": "https://github.com/Jonnyan404/clip9",
-    "description": "Self-hosted cross-device clipboard and file transfer. Rust server, single binary, no database.",
-    "detected_stack": [
-      "Standard Worker"
-    ],
-    "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:03:57.910076+00:00"
-  },
-  {
-    "name": "EnigmaCurry/cf-functions-demo",
-    "url": "https://github.com/EnigmaCurry/cf-functions-demo",
-    "description": "No description",
-    "detected_stack": [
-      "Standard Worker"
-    ],
-    "config_file": "wrangler.toml.jinja",
-    "discovered_at": "2026-12-19T00:03:59.061382+00:00"
+    "discovered_at": "2026-12-20T00:04:13.420776+00:00"
   },
   {
     "name": "haoming-luo/agentfem",
@@ -814,7 +804,27 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:04:00.199319+00:00"
+    "discovered_at": "2026-12-20T00:04:14.581281+00:00"
+  },
+  {
+    "name": "Jonnyan404/clip9",
+    "url": "https://github.com/Jonnyan404/clip9",
+    "description": "Self-hosted cross-device clipboard and file transfer. Rust server, single binary, no database.",
+    "detected_stack": [
+      "Standard Worker"
+    ],
+    "config_file": "wrangler.toml.template",
+    "discovered_at": "2026-12-20T00:04:15.733815+00:00"
+  },
+  {
+    "name": "EnigmaCurry/cf-functions-demo",
+    "url": "https://github.com/EnigmaCurry/cf-functions-demo",
+    "description": "No description",
+    "detected_stack": [
+      "Standard Worker"
+    ],
+    "config_file": "wrangler.toml.jinja",
+    "discovered_at": "2026-12-20T00:04:16.887946+00:00"
   },
   {
     "name": "TechRinger/security-scanner",
@@ -824,7 +834,7 @@
       "Hono"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:04:01.402131+00:00"
+    "discovered_at": "2026-12-20T00:04:18.068294+00:00"
   },
   {
     "name": "kalepail/nft-stellar-buzz",
@@ -834,7 +844,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.default",
-    "discovered_at": "2026-12-19T00:04:02.544662+00:00"
+    "discovered_at": "2026-12-20T00:04:19.258014+00:00"
   },
   {
     "name": "otienomaurice/otienomaurice.github.io",
@@ -844,7 +854,7 @@
       "Standard Worker"
     ],
     "config_file": "cloudflare__wrangler.toml.md",
-    "discovered_at": "2026-12-19T00:04:03.679637+00:00"
+    "discovered_at": "2026-12-20T00:04:20.421842+00:00"
   },
   {
     "name": "LakishaDev/vaga-beta-react",
@@ -854,7 +864,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:04:04.856740+00:00"
+    "discovered_at": "2026-12-20T00:04:21.588584+00:00"
   },
   {
     "name": "samunohito/misskey-github-notifier-next",
@@ -864,7 +874,7 @@
       "Hono"
     ],
     "config_file": "wrangler.jsonc.sample",
-    "discovered_at": "2026-12-19T00:04:06.003671+00:00"
+    "discovered_at": "2026-12-20T00:04:22.808854+00:00"
   },
   {
     "name": "jaybecca/tampslat",
@@ -874,7 +884,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.backup",
-    "discovered_at": "2026-12-19T00:04:07.158668+00:00"
+    "discovered_at": "2026-12-20T00:04:23.992001+00:00"
   },
   {
     "name": "noook/nook.sh",
@@ -884,7 +894,7 @@
       "Tailwind"
     ],
     "config_file": "wrangler.jsonc.example",
-    "discovered_at": "2026-12-19T00:04:08.320692+00:00"
+    "discovered_at": "2026-12-20T00:04:25.185175+00:00"
   },
   {
     "name": "mentimeter/linkup",
@@ -894,7 +904,7 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.sample",
-    "discovered_at": "2026-12-19T00:04:09.456210+00:00"
+    "discovered_at": "2026-12-20T00:04:26.319340+00:00"
   },
   {
     "name": "Linli1221/worker",
@@ -904,7 +914,7 @@
       "Postgres"
     ],
     "config_file": "wrangler.toml.template",
-    "discovered_at": "2026-12-19T00:04:10.648409+00:00"
+    "discovered_at": "2026-12-20T00:04:27.495447+00:00"
   },
   {
     "name": "benmix/opencatd_worker",
@@ -914,20 +924,20 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.bak",
-    "discovered_at": "2026-12-19T00:04:11.800890+00:00"
+    "discovered_at": "2026-12-20T00:04:28.687076+00:00"
   },
   {
     "name": "Arefmtl/arefera_admin_panel",
     "url": "https://github.com/Arefmtl/arefera_admin_panel",
     "description": "\ud83e\udd16 Telegram Bot + Admin Panel \u2014 Cloudflare Workers, Next.js, AI content generation, YouTube/Spotify download",
     "detected_stack": [
-      "Next.js",
       "Radix",
       "Prisma",
+      "Next.js",
       "Tailwind"
     ],
     "config_file": "wrangler.toml",
-    "discovered_at": "2026-12-19T00:04:12.967613+00:00"
+    "discovered_at": "2026-12-20T00:04:29.845661+00:00"
   },
   {
     "name": "strongo01/ovlive",
@@ -937,16 +947,6 @@
       "Standard Worker"
     ],
     "config_file": "wrangler.toml.before-ovlive-realtime-20261013-091540.bak",
-    "discovered_at": "2026-12-19T00:04:14.134734+00:00"
-  },
-  {
-    "name": "Matusimasinnji/E2EE-Chat-MySteryPaw",
-    "url": "https://github.com/Matusimasinnji/E2EE-Chat-MySteryPaw",
-    "description": "No description",
-    "detected_stack": [
-      "Standard Worker"
-    ],
-    "config_file": "wrangler.jsonc.bak",
-    "discovered_at": "2026-12-19T00:04:15.320531+00:00"
+    "discovered_at": "2026-12-20T00:04:31.020804+00:00"
   }
 ]
